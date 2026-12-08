@@ -31,6 +31,7 @@
 - [OpenWhispr](https://openwhispr.com/): .md, .sqlite
 - [Openza Tasks](https://openza.org/tasks/): .sqlite
 - [Ouro MD](https://ouroboros.bot/ouro-md/): .md, mcp
+- [Ouroboros](https://github.com/ourostack/ouroboros): .md, .sqlite, .json, .jsonl, git, mcp, acp
 - [outl](https://outl.app/): .md
 - [Plaintask](https://plaintask.app/): .md, mcp
 - [Pompom](https://withpompom.com/): .md, .yaml, git
