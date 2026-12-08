@@ -10,6 +10,7 @@
 - [EmptyOS](https://emptyos.com/): .html, .sqlite, git, mcp
 - [GitKB](https://gitkb.com/): .md, .yaml, mcp
 - [Glyph](https://glyphformac.com/): .md, .yaml, .excalidraw, git
+- [Health.md](https://healthmd.app/): .md, .yaml, mcp
 - [illimité](https://illimite.io/): .md, .yaml, mcp
 - [Jo](https://tryjo.app/): .json
 - [JSON Canvas](https://jsoncanvas.org/): .canvas
